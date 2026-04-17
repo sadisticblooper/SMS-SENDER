@@ -1,4 +1,3 @@
-#This script does't directly send otp to people rather I just used the website of a popular bomber. it was slow and sent like 30 sms in 67 eons so this script uses black magic and baby oil to crank those numbers to 1.1k in 90 seconds. I am not gonna pretend i recieved permission from the website or the poor soul i used as a test subject to send a gazillion sms 
 
 
 
